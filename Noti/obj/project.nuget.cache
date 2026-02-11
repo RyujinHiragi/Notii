@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ivlHvZMYq9w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\Desktop\\notifiquer\\Noti\\Noti\\Noti.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}
